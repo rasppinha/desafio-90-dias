@@ -61,4 +61,19 @@
 #     valor = float(input("Valor da peça: "))
 #     total = total + valor
 # print(f"Total: R$ {total:.2f}")
------------------------------------------
+
+ ##dia 24
+
+# Teste para aprendizagem
+
+# pecas = [10, 20, 30]
+# for valor in pecas:
+#     print(valor)  
+
+# Treino:
+
+pecas = [10, 20, 30, 40]
+total = 0
+for valor in pecas:
+    total = total + valor
+print(f"Total: R$ {total:.2f}")

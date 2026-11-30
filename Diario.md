@@ -96,3 +96,6 @@ Ciclo: Editar, add, commit, push
 
 ## Dia 23 27/11/2026
 - Refiz todo o exercicio anterior de forma mais simplificada afim de entender, e tirar todas duvidas.
+
+## Dia 24 29/11/2026
+- Criei um codigo usando o for para criar uma lista e somar a quantidade.
