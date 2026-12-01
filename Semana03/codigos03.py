@@ -62,7 +62,7 @@
 #     total = total + valor
 # print(f"Total: R$ {total:.2f}")
 
- ##dia 24
+ ## Dia 24
 
 # Teste para aprendizagem
 
@@ -72,8 +72,22 @@
 
 # Treino:
 
-pecas = [10, 20, 30, 40]
+# pecas = [10, 20, 30, 40]
+# total = 0
+# for valor in pecas:
+#     total = total + valor
+# print(f"Total: R$ {total:.2f}")
+
+ ## Dia 25
+
+pecas = [10, 20, 30]
+
 total = 0
 for valor in pecas:
     total = total + valor
+
+quantidade = ______
+media = ______ / ______
+
 print(f"Total: R$ {total:.2f}")
+print(f"Média: R$ {media:.2f}")

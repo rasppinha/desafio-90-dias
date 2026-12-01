@@ -99,3 +99,6 @@ Ciclo: Editar, add, commit, push
 
 ## Dia 24 29/11/2026
 - Criei um codigo usando o for para criar uma lista e somar a quantidade.
+
+## Dia 25 30/11/2026
+- Iniciei com um quiz e um codigo para testar o "len" e testar a média.
