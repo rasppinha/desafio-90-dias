@@ -80,14 +80,44 @@
 
  ## Dia 25
 
-pecas = [10, 20, 30]
+# pecas = [10, 20, 30]
 
-total = 0
-for valor in pecas:
-    total = total + valor
+# total = 0
+# for valor in pecas:
+#     total = total + valor
 
-quantidade = ______
-media = ______ / ______
+# quantidade = ______
+# media = ______ / ______
 
-print(f"Total: R$ {total:.2f}")
-print(f"Média: R$ {media:.2f}")
+# print(f"Total: R$ {total:.2f}")
+# print(f"Média: R$ {media:.2f}")
+
+ ## Dia 26
+
+#testes
+
+# pecas = [10, 20, 30]
+# print(len(pecas))
+
+# quantidade = len(pecas)
+# print(quantidade)
+
+# total = 0
+# for valor in pecas:
+#     total = total + valor
+# print(total)
+
+# media = total / quantidade
+# print(media)
+
+## Codigo de teste completo
+
+# pecas = [10, 20, 30]
+# quantidade = len(pecas)
+
+# total = 0
+# for valor in pecas:
+#     total = total + valor
+
+# media = total / quantidade
+# print(f"Média: R$ {media:.2f}")

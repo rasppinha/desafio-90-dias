@@ -102,3 +102,7 @@ Ciclo: Editar, add, commit, push
 
 ## Dia 25 30/11/2026
 - Iniciei com um quiz e um codigo para testar o "len" e testar a média.
+
+## Dia 26 01/12/2026
+ -Refiz o Len e media de lista, em passos para entender melhor como funciona.
+ -Fiz outro quiz junto a claude para ajudar.
