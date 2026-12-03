@@ -104,5 +104,9 @@ Ciclo: Editar, add, commit, push
 - Iniciei com um quiz e um codigo para testar o "len" e testar a média.
 
 ## Dia 26 01/12/2026
- -Refiz o Len e media de lista, em passos para entender melhor como funciona.
- -Fiz outro quiz junto a claude para ajudar.
+ - Refiz o Len e media de lista, em passos para entender melhor como funciona.
+ - Fiz outro quiz junto a claude para ajudar.
+
+## Dia 27 02/12/2026
+- Refiz novamente codigos usando o len e o for para mostrar a quantidade, somar e mostrar a média.
+- Fiz alguns exerciocios para treinar o print usando f-strings

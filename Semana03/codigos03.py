@@ -121,3 +121,56 @@
 
 # media = total / quantidade
 # print(f"Média: R$ {media:.2f}")
+
+ ## Dia 27
+
+ # Revisando todo o LEN
+
+# pecas = [5, 15, 25, 35, 45]
+# print(len(pecas))
+
+# pecas = [10, 20, 30]
+# quantidade = len(pecas)
+# print(quantidade)
+
+# pecas = [10, 20, 30, 40]
+# total = 100
+# print(total / 3)
+# print(total / len(pecas))
+
+# pecas = [10, 20, 30, 40]
+
+# total = 0
+# for valor in pecas:
+#     total = total + valor
+
+# quantidade = len(pecas)
+# media = total / quantidade
+# print(media)
+
+
+# Exercicio
+
+# 1. Guardar: a lista com o valor de cada peça [10, 20, 30, 40]
+# 2. Somar: criar a gaveta total em zero, e a cada volta do for somar o item da volta
+# 3. Contar: guardar na gaveta quantidade o número de itens da lista
+# 4. Calcular: guardar na gaveta media o total dividido pela quantidade
+# 5. Mostrar: a média com 2 casas decimais
+
+# pecas = [10, 20, 30 ,40]
+
+# total = 0
+
+# for quantidade in pecas:
+#     total = total + quantidade
+
+# unidades = len(pecas)
+# media = total / unidades
+# print (f"Media: R$ {media:.2f}")
+
+ #for somou a lista na identação total = total + quantidade para somar.
+ #len contou a quantidade de itens da lista
+ #print tirou a media entre a soma da lista (for) e a quantidade (len)
+ #print (f) define o texto dentro das "" uma string para printar daquele jeito.
+ #{:.2f} antes dos dois pontos a gaveta que eu quero chamar para printar apos o f"" e o .2f é duas casas decimais apos o ponto.
+ # apos o print tudo sempre dentro do ()
