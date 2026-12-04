@@ -174,3 +174,25 @@
  #print (f) define o texto dentro das "" uma string para printar daquele jeito.
  #{:.2f} antes dos dois pontos a gaveta que eu quero chamar para printar apos o f"" e o .2f é duas casas decimais apos o ponto.
  # apos o print tudo sempre dentro do ()
+
+ ## Dia 28
+
+# pecas = [10, 20, 30]
+# for valor in pecas:
+#     print(valor, valor > 15)
+
+# pecas = [10, 20, 30]
+
+# caras = 0
+# for valor in pecas:
+#     if valor > 15:
+#         caras = caras + 1
+# print (f"Peças acima de R$ 15: {caras}")
+
+pecas = [10, 20, 30]
+
+for valor in pecas:
+    caras = 0
+    if valor > 15:
+        caras = caras + 1
+print(f"Peças acima de R$ 15: {caras}")

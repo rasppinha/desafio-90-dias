@@ -110,3 +110,6 @@ Ciclo: Editar, add, commit, push
 ## Dia 27 02/12/2026
 - Refiz novamente codigos usando o len e o for para mostrar a quantidade, somar e mostrar a média.
 - Fiz alguns exerciocios para treinar o print usando f-strings
+
+## Dia 28 03/12/2026
+- Criei codigos para treinar o if junto do for e len.
